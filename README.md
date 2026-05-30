@@ -81,3 +81,10 @@ Future Improvements
 -	Add LIME or SHAP for per-email local explainability
 -	Explore ensemble methods such as stacking Naive Bayes and Logistic Regression
 
+  4 Screenchots:
+  <img width="1324" height="580" alt="image" src="https://github.com/user-attachments/assets/af606585-4e58-402b-9958-2cedd1ad2f45" />
+<img width="1330" height="449" alt="image" src="https://github.com/user-attachments/assets/19806670-78c0-4136-b74a-d6c4fb6c0d73" />
+<img width="1242" height="625" alt="image" src="https://github.com/user-attachments/assets/e14c5fd8-69af-48d2-b488-8f02115bdde5" />
+<img width="1322" height="438" alt="image" src="https://github.com/user-attachments/assets/20328d93-615c-4550-86e1-f7a33fffe98b" />
+
+
